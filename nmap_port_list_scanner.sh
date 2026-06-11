@@ -1,6 +1,6 @@
 # By Amine Hanafi (Ghos1h)
 
-# To get open port for every IP, run : rustscan rustscan_result.txt
+# To get open port for every IP, run : rustscan -a <IP_list> > rustscan_result.txt
 # Expected rustscan_result.txt format : "10.0.0.1 -> [22,80,445...]"
 # Usage ./nmap_bracket_scan.sh
 
